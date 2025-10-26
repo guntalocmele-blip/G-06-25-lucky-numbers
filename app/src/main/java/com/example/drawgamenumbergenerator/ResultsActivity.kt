@@ -10,7 +10,7 @@ import androidx.core.view.GravityCompat
 import androidx.drawerlayout.widget.DrawerLayout
 import androidx.recyclerview.widget.LinearLayoutManager
 import androidx.recyclerview.widget.RecyclerView
-import com.example.drawgamenumbergenerator.databinding.ActivityResultsMainBinding // IMPORTANT: Change binding class
+import com.example.drawgamenumbergenerator.databinding.ActivityResultsMainBinding
 import com.google.android.material.navigation.NavigationView
 import com.google.firebase.database.DataSnapshot
 import com.google.firebase.database.DatabaseError
@@ -90,7 +90,6 @@ class ResultsActivity : AppCompatActivity(), NavigationView.OnNavigationItemSele
     }
 
     private fun fetchAllResultsData() {
-        // ... your existing fetchAllResultsData function remains exactly the same ...
         val databaseRoot = FirebaseDatabase.getInstance().getReference("draw_results")
 
         databaseRoot.addValueEventListener(object : ValueEventListener {
