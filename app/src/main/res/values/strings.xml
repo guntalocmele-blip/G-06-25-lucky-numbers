@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">Laimīgie skaitļi</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string name="nav_header_title">G-06-25</string>
+    <string name="nav_header_subtitle">Gunta Ločmele un Deivs Kalniņš</string>
+    <string name="nav_header_desc">Navigation header</string>
+    <string name="action_settings">Settings</string>
+
+    <string name="menu_home">Sākums</string>
+    <string name="menu_generate_numbers">Ģenerēt laimīgos skaitļus</string>
+    <string name="menu_draw_results">Rezultāti</string>
+    <string name="menu_statistics">Izkritušo skaitļu statistika</string>
+    <string name="button_generate">ĢENERĒT</string>
+    <string name="results_main_numbers">Skaitļi:</string>
+    <string name="results_euro_numbers">Papildskaitļi:</string>
+    <string name="results_viking_number">Viking skaitlis:</string>
+    <string name="drawn_number_statistics">Izkritušo skaitļu statistika</string>
+    <string name="lottery">Loterija</string>
+    <string name="choose">Izvēlies…</string>
+    <string name="date_range">Intervāls</string>
+    <string name="main_numbers">Skaitļi</string>
+    <string name="next_draw_date">Nākamā izloze: %1$s</string>
+
+</resources>

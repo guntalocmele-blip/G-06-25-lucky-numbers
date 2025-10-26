@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "223302825009",
+    "firebase_url": "https://draw-game-number-generator.europe-west1.firebasedatabase.app",
+    "project_id": "draw-game-number-generator",
+    "storage_bucket": "draw-game-number-generator.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:223302825009:android:3af807e82276be85345110",
+        "android_client_info": {
+          "package_name": "com.example.drawgamenumbergenerator"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDGMKGAxR54WsBNr4_asnbSCT_6YsBO1lM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

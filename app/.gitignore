@@ -1,0 +1,32 @@
+# Folders and files to ignore in an Android project
+
+# Built application files
+*.apk
+*.aab
+
+# Files for the ART/Dalvik VM
+*.dex
+
+# Built C/C++ libraries
+*.so
+
+# Android Studio files
+.gradle
+/build/
+/captures/
+.idea/
+local.properties
+*.iml
+
+# Keystore files
+*.jks
+*.keystore
+
+# Google services file (if you have one and want to keep it private)
+# google-services.json
+
+# Crashlytics files
+com_crashlytics_export_strings.xml
+crashlytics.properties
+crashlytics-build.properties
+fabric.properties
